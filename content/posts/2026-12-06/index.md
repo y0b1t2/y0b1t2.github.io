@@ -5,6 +5,7 @@ slug: '2026-12-06'
 draft: false
 categories:
 - 01_月報
+mastodon: https://fedibird.com/@y0b1t2/117739413197954929
 bluesky: https://bsky.app/profile/y0b1t2.bsky.social/post/3n3ytpej7pc26
 cover:
   image: 退職届.jpg
