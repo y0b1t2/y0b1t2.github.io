@@ -6,7 +6,7 @@ draft: false
 categories:
 - 02_日記
 cover:
-  image: スチールラック.png
+  image: あそびのかんけい.jpg
   relative: true
   hiddenInSingle: true
 ---
