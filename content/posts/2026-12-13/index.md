@@ -5,6 +5,8 @@ slug: '2026-12-13'
 draft: false
 categories:
 - 02_日記
+mastodon: https://fedibird.com/@y0b1t2/117776235034222726
+bluesky: https://bsky.app/profile/y0b1t2.bsky.social/post/3n4j6zchso22n
 cover:
   image: あそびのかんけい.jpg
   relative: true
